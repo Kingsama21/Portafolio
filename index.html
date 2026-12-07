@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rafael García · Desarrollador de Software</title>
+  <meta name="description" content="Portafolio de Rafael García, desarrollador de software y estudiante de Ingeniería en Software. Proyectos, habilidades y contacto.">
+  <meta name="theme-color" content="#0b1020">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rafael García · Desarrollador de Software">
+  <meta property="og:description" content="Proyectos, habilidades y contacto.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Aplicar el tema guardado antes de pintar (evita parpadeo) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+        integrity="sha384-/rJKQnzOkEo+daG0jMjU1IwwY9unxt1NBw3Ef2fmOJ3PW/TfAg2KXVoWwMZQZtw9" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Iconos SVG (sprite) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 6 9-6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  </svg>
+
+  <div class="bg" aria-hidden="true"><span class="blob blob--1"></span><span class="blob blob--2"></span><span class="grid-lines"></span></div>
+
+  <header class="site-header" id="inicio-header">
+    <nav class="nav container" aria-label="Principal">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio"><span class="brand__mark" id="brandMark">RG</span><span class="brand__name">Rafael García</span></a>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Cambiar tema claro/oscuro">
+          <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <button class="icon-btn nav__burger" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- HERO -->
+    <section class="hero container" id="inicio" aria-labelledby="heroTitle">
+      <div class="hero__text" data-aos="fade-up">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Disponible para nuevos proyectos</p>
+        <h1 id="heroTitle">Hola, soy <span class="gradient-text" id="heroName">Rafael García</span></h1>
+        <p class="hero__role"><span id="typed" aria-hidden="true"></span><span class="sr-only" id="typedStatic">Desarrollador de Software</span></p>
+        <p class="hero__summary" id="heroSummary"></p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#proyectos">Ver proyectos <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost" href="#contacto">Contactarme</a>
+        </div>
+        <ul class="social" id="heroSocial" aria-label="Redes"></ul>
+      </div>
+
+      <div class="hero__media" data-aos="zoom-in" data-aos-delay="150">
+        <div class="avatar" id="avatar">
+          <img id="avatarImg" alt="Foto de Rafael García" width="480" height="480" decoding="async" fetchpriority="high">
+          <span class="avatar__fallback" id="avatarFallback" aria-hidden="true">RG</span>
+        </div>
+        <div class="floating-card floating-card--a" aria-hidden="true"><strong id="statProjects">–</strong><span>proyectos</span></div>
+        <div class="floating-card floating-card--b" aria-hidden="true"><strong id="statTechs">–</strong><span>tecnologías</span></div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section class="section container" id="sobre-mi" aria-labelledby="aboutTitle">
+      <header class="section__head" data-aos="fade-up">
+        <p class="section__kicker">Sobre mí</p>
+        <h2 id="aboutTitle">Un poco de contexto</h2>
+      </header>
+      <div class="about">
+        <div class="about__text" id="aboutText" data-aos="fade-right"></div>
+        <aside class="about__card card" data-aos="fade-left" aria-label="Formación">
+          <h3>Formación</h3>
+          <p class="about__degree" id="studyDegree"></p>
+          <p class="muted" id="studyPlace"></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="section container" id="habilidades" aria-labelledby="skillsTitle">
+      <header class="section__head" data-aos="fade-up">
+        <p class="section__kicker">Habilidades</p>
+        <h2 id="skillsTitle">Con lo que trabajo</h2>
+      </header>
+      <ul class="skills" id="skillsList"></ul>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section container" id="proyectos" aria-labelledby="projectsTitle">
+      <header class="section__head" data-aos="fade-up">
+        <p class="section__kicker">Proyectos</p>
+        <h2 id="projectsTitle">Lo que he construido</h2>
+        <p class="section__lead">Se cargan en vivo desde mi BackOffice (API pública), junto con mis repositorios de GitHub.</p>
+      </header>
+
+      <div class="toolbar" id="toolbar" hidden>
+        <label class="search" for="searchInput">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <span class="sr-only">Buscar proyectos</span>
+          <input id="searchInput" type="search" placeholder="Buscar por nombre o descripción…" autocomplete="off">
+        </label>
+        <div class="chips" id="filterChips" role="group" aria-label="Filtrar por tecnología"></div>
+      </div>
+
+      <p class="sr-only" id="resultsStatus" role="status" aria-live="polite"></p>
+      <div class="projects" id="projectsGrid" aria-busy="true"></div>
+      <div id="projectsState"></div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section container" id="contacto" aria-labelledby="contactTitle">
+      <div class="contact card" data-aos="fade-up">
+        <p class="section__kicker">Contacto</p>
+        <h2 id="contactTitle">¿Trabajamos juntos?</h2>
+        <p class="section__lead">Escríbeme o revisa mi código. Con gusto platico sobre tu idea.</p>
+        <div class="contact__actions" id="contactActions"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year"></span> <span id="footName">Rafael García</span>. Hecho con HTML, CSS y JavaScript.</p>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+
+  <!-- Detalle de proyecto -->
+  <dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
+    <article class="modal__body">
+      <button class="icon-btn modal__close" id="modalClose" type="button" aria-label="Cerrar"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <div class="modal__media" id="modalMedia"></div>
+      <div class="modal__content">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <ul class="tags" id="modalTags"></ul>
+        <div class="modal__actions" id="modalActions"></div>
+      </div>
+    </article>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"
+          integrity="sha384-n1AULnKdMJlK1oQCLNDL9qZsDgXtH6jRYFCpBtWFc+a9Yve0KSoMn575rk755NJZ" crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"
+          integrity="sha384-cMrTlShXEGSdSFA359p+3aVUxK/R+0TAfbRZMcTlAn8yqzxEDj05QsS65nTFMMj4" crossorigin="anonymous" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
